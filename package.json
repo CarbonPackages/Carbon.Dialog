@@ -17,19 +17,19 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "autoprefixer": "^10.5.0",
-    "cssnano": "^8.0.2",
-    "esbuild": "^0.28.1",
-    "eslint": "^10.5.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-prettier": "^5.5.6",
-    "postcss": "^8.5.23",
-    "postcss-cli": "^11.0.1",
-    "postcss-import": "^16.1.1",
-    "postcss-nested": "^7.0.2",
-    "prettier": "^3.8.4",
-    "stylelint": "^17.13.0",
-    "stylelint-config-standard": "^40.0.0"
+    "autoprefixer": "^10.7.1",
+    "cssnano": "^10.1.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-prettier": "^5.5.7",
+    "postcss": "^8.5.35",
+    "postcss-cli": "^12.0.0",
+    "postcss-import": "^17.0.1",
+    "postcss-nested": "^9.0.1",
+    "prettier": "^3.10.3",
+    "stylelint": "^18.2.0",
+    "stylelint-config-standard": "^41.1.0"
   },
   "scripts": {
     "css": "postcss Resources/Private/Assets/*.pcss --no-map --ext css --dir Resources/Public",
@@ -37,6 +37,5 @@
     "module": "esbuild Resources/Private/Assets/Main.js --minify --bundle --format=esm --outdir=Resources/Public --out-extension:.js=.mjs",
     "build": "pnpm css && pnpm js && pnpm module",
     "start": "pnpm build"
-  },
-  "packageManager": "pnpm@11.6.0+sha512.9a36518224080c6fe5165afdcfe79bfa118c29be703f3f462b1e32efe1e98e47e8750b148e08286250aad4113cc7993ca413c4e2cd447752708c2ee5751bc95f"
+  }
 }
